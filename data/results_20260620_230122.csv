@@ -1,0 +1,11 @@
+trial,image_id,ground_truth,response,accuracy,reaction_time_ms,confidence
+1,demo_010_ai,ai,ai,1,5228.73,4
+2,demo_009_ai,ai,ai,1,4410.99,4
+3,demo_002_real,real,ai,0,2628.58,4
+4,demo_005_ai,ai,ai,1,349.7,4
+5,demo_004_ai,ai,ai,1,292.58,4
+6,demo_006_real,real,ai,0,435.48,4
+7,demo_001_real,real,ai,0,295.41,4
+8,demo_007_real,real,ai,0,256.31,4
+9,demo_003_real,real,ai,0,254.7,4
+10,demo_008_real,real,ai,0,264.61,4
